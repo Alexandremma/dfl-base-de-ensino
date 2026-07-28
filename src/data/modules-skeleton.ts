@@ -53,28 +53,6 @@ function buildSkeletonModule(
 
 export const skeletonModules: Module[] = [
   buildSkeletonModule(
-    'm6',
-    'react-fundamentos',
-    6,
-    'React: Fundamentos',
-    'Componentes, props, estado e efeitos — catálogo da Estante em React.',
-    'Catálogo da Estante em React + TypeScript com filtros e carrinho básico.',
-    [
-      {
-        slug: 'ambiente-e-render',
-        title: 'Ambiente e render',
-        summary:
-          'Bootstrap Vite da Estante + tour pelos arquivos/pastas do projeto (package.json, src/, main.tsx).',
-      },
-      { slug: 'componentizacao', title: 'Componentização e props', summary: 'BookCard, Navbar, PriceTag.' },
-      { slug: 'listas-e-condicional', title: 'Listas com .map() e condicional', summary: 'Lista de livros e badge Esgotado.' },
-      { slug: 'eventos-react', title: 'Eventos no React', summary: 'Busca, categoria e adicionar ao carrinho.' },
-      { slug: 'usestate', title: 'useState', summary: 'Filtros e estado do carrinho.' },
-      { slug: 'useeffect', title: 'useEffect', summary: 'Carregar livros ao abrir o catálogo.' },
-      { slug: 'formularios', title: 'Formulários controlados', summary: 'Busca avançada e checkout.' },
-    ],
-  ),
-  buildSkeletonModule(
     'm7',
     'ui-profissional',
     7,

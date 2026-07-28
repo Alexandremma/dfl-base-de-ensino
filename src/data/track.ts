@@ -5,6 +5,7 @@ import { module02HtmlCss } from '@/data/module-02-html-css'
 import { module03Javascript } from '@/data/module-03-javascript'
 import { module04Dom } from '@/data/module-04-dom'
 import { module05Typescript } from '@/data/module-05-typescript'
+import { module06React } from '@/data/module-06-react'
 import { skeletonModules } from '@/data/modules-skeleton'
 import type { Track } from '@/types/content'
 
@@ -25,6 +26,7 @@ export const track: Track = {
     module03Javascript,
     module04Dom,
     module05Typescript,
+    module06React,
     ...skeletonModules,
   ],
 }
