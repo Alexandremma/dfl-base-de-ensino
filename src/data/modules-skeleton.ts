@@ -53,30 +53,6 @@ function buildSkeletonModule(
 
 export const skeletonModules: Module[] = [
   buildSkeletonModule(
-    'm10',
-    'supabase',
-    10,
-    'Backend com Supabase',
-    'Auth, RLS, Realtime e Edge Functions — Estante com dados reais.',
-    'Estante com login, RLS em pedidos, catálogo real e realtime de estoque. [INT] React + Supabase.',
-    [
-      { slug: 'arquitetura-supabase', title: 'Arquitetura do Supabase', summary: 'Do mock à produção em semanas.' },
-      { slug: 'modelagem-er', title: 'Modelagem ER básica', summary: 'books, orders, order_items, profiles.' },
-      { slug: 'sql-essencial', title: 'SQL essencial', summary: 'Queries do catálogo e pedidos.' },
-      {
-        slug: 'conexao-client',
-        title: 'Conexão e client JS',
-        summary: 'createClient na Estante. [INT] React + Supabase client.',
-      },
-      { slug: 'crud-rest', title: 'CRUD com o client + REST API', summary: 'Livros reais no lugar do mock.' },
-      { slug: 'auth', title: 'Auth: autenticação', summary: 'Login do cliente e pedidos.' },
-      { slug: 'rls', title: 'Autorização, roles e RLS', summary: 'Cada cliente só vê os próprios pedidos.' },
-      { slug: 'realtime', title: 'Realtime', summary: 'Estoque ao vivo em duas abas.' },
-      { slug: 'edge-functions', title: 'Edge Functions e Webhooks', summary: 'E-mail de confirmação do pedido.' },
-      { slug: 'schemas-deploy', title: 'Schemas, migrações e deploy', summary: 'Checklist de deploy da Estante.' },
-    ],
-  ),
-  buildSkeletonModule(
     'm11',
     'projeto-integrador',
     11,

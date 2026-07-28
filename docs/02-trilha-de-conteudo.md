@@ -229,9 +229,9 @@ Total: **12 módulos, ~56 lições** (com M0.5 de nomenclatura/pastas). Pontes *
 - [ ] Definir os enunciados exatos dos exercícios interativos de cada lição restante (M2+).
 - [x] Definir o fio condutor dos exemplos: **Estante** (e-commerce de livros), evoluindo M0→M11.
 - [x] Padrão de qualidade: teoria com embasamento + exemplos passo a passo (`docs/04-padrao-de-conteudo.md`).
-- [x] M0–M9 escritos no novo padrão (com [INT] em M2–M9).
+- [x] M0–M10 escritos no novo padrão (com [INT] em M2–M10).
 - [x] Infra de Integração (`SectionKind.Integration`) na app + docs.
-- [ ] M10+ (Supabase / integrador) com o mesmo padrão e pontes [INT] quando couber.
+- [ ] M11 (projeto integrador) com o mesmo padrão.
 - [ ] Definir o dataset mock inicial de livros (8–12 livros fictícios com categorias) para reusar em todas as lições.
 - [ ] Validar profundidade de `git rebase`, `reduce` e generics (mantidos como "noção" por ora).
 - [ ] Revisar carga de cada módulo após as primeiras lições escritas (dividir lições longas).
