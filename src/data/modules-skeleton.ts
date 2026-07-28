@@ -53,20 +53,6 @@ function buildSkeletonModule(
 
 export const skeletonModules: Module[] = [
   buildSkeletonModule(
-    'm5',
-    'typescript',
-    5,
-    'TypeScript Essencial',
-    'Tipos, const, enums e generics — tipando Book, CartItem e OrderStatus.',
-    'Migrar catálogo + carrinho da Estante para TypeScript.',
-    [
-      { slug: 'por-que-typescript', title: 'Por que TypeScript', summary: 'Refatorar o carrinho com segurança.' },
-      { slug: 'tipos-fundamentais', title: 'Tipos fundamentais', summary: 'Tipar Book, CartItem e User.' },
-      { slug: 'const-e-enum', title: 'const, enum e literais', summary: 'CATEGORIES e OrderStatus.' },
-      { slug: 'funcoes-e-generics', title: 'Funções e generics', summary: 'formatPrice e Array<Book>.' },
-    ],
-  ),
-  buildSkeletonModule(
     'm6',
     'react-fundamentos',
     6,
