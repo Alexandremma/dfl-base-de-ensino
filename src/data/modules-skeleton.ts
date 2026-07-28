@@ -53,24 +53,6 @@ function buildSkeletonModule(
 
 export const skeletonModules: Module[] = [
   buildSkeletonModule(
-    'm7',
-    'ui-profissional',
-    7,
-    'UI Profissional',
-    'Tailwind, shadcn/ui e lucide — cara de produto na Estante.',
-    'UI da Estante redesenhada com Tailwind + shadcn/ui + lucide. [INT] React + Tailwind.',
-    [
-      { slug: 'tailwind-fundamentos', title: 'Tailwind CSS: fundamentos', summary: 'Estilizar BookCard com utilities.' },
-      { slug: 'tailwind-layout', title: 'Tailwind: layout e responsividade', summary: 'Grade do catálogo + dark mode.' },
-      {
-        slug: 'shadcn-ui',
-        title: 'shadcn/ui',
-        summary: 'Dialog do carrinho e Card de livro. [INT] React + Tailwind + shadcn.',
-      },
-      { slug: 'lucide-polimento', title: 'lucide-icons e polimento', summary: 'Ícones de carrinho, livro e filtro.' },
-    ],
-  ),
-  buildSkeletonModule(
     'm8',
     'arquitetura-react',
     8,
