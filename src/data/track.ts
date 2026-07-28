@@ -3,6 +3,7 @@ import { module00Ambiente } from '@/data/module-00-ambiente'
 import { module01Git } from '@/data/module-01-git'
 import { module02HtmlCss } from '@/data/module-02-html-css'
 import { module03Javascript } from '@/data/module-03-javascript'
+import { module04Dom } from '@/data/module-04-dom'
 import { skeletonModules } from '@/data/modules-skeleton'
 import type { Track } from '@/types/content'
 
@@ -21,6 +22,7 @@ export const track: Track = {
     module01Git,
     module02HtmlCss,
     module03Javascript,
+    module04Dom,
     ...skeletonModules,
   ],
 }

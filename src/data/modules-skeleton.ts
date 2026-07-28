@@ -53,27 +53,6 @@ function buildSkeletonModule(
 
 export const skeletonModules: Module[] = [
   buildSkeletonModule(
-    'm4',
-    'dom-eventos',
-    4,
-    'DOM e Eventos',
-    'Manipular a página e reagir a cliques — carrinho da Estante em JS puro.',
-    'Catálogo + carrinho da Estante em HTML/CSS/JS puro (bloco [INT] HTML+CSS+JS).',
-    [
-      { slug: 'o-dom', title: 'O DOM', summary: 'Renderizar a grade de livros via JS.' },
-      {
-        slug: 'eventos',
-        title: 'Eventos e disparo de eventos',
-        summary: 'Adicionar ao carrinho e filtrar. [INT] como o JS entra no HTML.',
-      },
-      {
-        slug: 'crud-dom',
-        title: 'Projeto DOM: CRUD em memória',
-        summary: 'Carrinho completo. [INT] HTML + CSS + JS conversando de ponta a ponta.',
-      },
-    ],
-  ),
-  buildSkeletonModule(
     'm5',
     'typescript',
     5,
