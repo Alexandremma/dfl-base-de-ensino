@@ -53,29 +53,6 @@ function buildSkeletonModule(
 
 export const skeletonModules: Module[] = [
   buildSkeletonModule(
-    'm8',
-    'arquitetura-react',
-    8,
-    'Arquitetura Frontend',
-    'Camadas, services, hooks, router e Context — Estante profissional.',
-    'Estante refatorada em camadas (pages/components/hooks/services/types).',
-    [
-      { slug: 'programacao-em-camadas', title: 'Programação em camadas', summary: 'BookCard não fala com a API.' },
-      {
-        slug: 'estrutura-de-pastas',
-        title: 'Estrutura de pastas e padrões de arquivo',
-        summary:
-          'Padrões components/hooks/services/types + nomenclatura de pastas/arquivos na Estante (aprofundamento do M0.5).',
-      },
-      { slug: 'padrao-service', title: 'Padrão service', summary: 'bookService e cartService.' },
-      { slug: 'custom-hooks', title: 'Custom hooks', summary: 'useBooks, useCart, useBookFilters.' },
-      { slug: 'react-router', title: 'react-router', summary: 'Rotas /livros/:id e /carrinho.' },
-      { slug: 'context-api', title: 'Context API', summary: 'CartProvider e ThemeProvider.' },
-      { slug: 'devtools', title: 'React DevTools', summary: 'Depurar re-renders do BookCard.' },
-      { slug: 'component-patterns', title: 'Component patterns', summary: 'BookList + BookCard.' },
-    ],
-  ),
-  buildSkeletonModule(
     'm9',
     'react-query',
     9,
