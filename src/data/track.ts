@@ -8,6 +8,7 @@ import { module05Typescript } from '@/data/module-05-typescript'
 import { module06React } from '@/data/module-06-react'
 import { module07Ui } from '@/data/module-07-ui'
 import { module08Architecture } from '@/data/module-08-architecture'
+import { module09ReactQuery } from '@/data/module-09-react-query'
 import { skeletonModules } from '@/data/modules-skeleton'
 import type { Track } from '@/types/content'
 
@@ -31,6 +32,7 @@ export const track: Track = {
     module06React,
     module07Ui,
     module08Architecture,
+    module09ReactQuery,
     ...skeletonModules,
   ],
 }

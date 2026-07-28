@@ -53,24 +53,6 @@ function buildSkeletonModule(
 
 export const skeletonModules: Module[] = [
   buildSkeletonModule(
-    'm9',
-    'react-query',
-    9,
-    'react-query',
-    'Server state, cache e mutations — catálogo da Estante com TanStack Query.',
-    'Catálogo da Estante com react-query (listagem, detalhe e mutation). [INT] service + react-query.',
-    [
-      { slug: 'por-que-react-query', title: 'Por que react-query', summary: 'Livros no servidor, carrinho no Context.' },
-      { slug: 'queries', title: 'Queries', summary: 'useBooksQuery e useBookQuery.' },
-      { slug: 'mutations', title: 'Mutations e invalidação', summary: 'Criar pedido e invalidar listagem.' },
-      {
-        slug: 'service-mais-query',
-        title: 'Padrão service + react-query',
-        summary: 'Hooks consumindo bookService. [INT] camadas + TanStack Query.',
-      },
-    ],
-  ),
-  buildSkeletonModule(
     'm10',
     'supabase',
     10,
